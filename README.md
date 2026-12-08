@@ -1,5 +1,5 @@
 <img 
-  src="Fernweh.png" 
+  src="Painel-Roxo.png" 
   alt="Banner Sara Oliveira"
   width="1584"
   height="500"
